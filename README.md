@@ -12,6 +12,7 @@ Supervisor Agent (Coordinates)
     ├── Analyst Agent (Analyzes data)
     └── Writer Agent (Creates reports)
 ```
+<img width="784" height="412" alt="image" src="https://github.com/user-attachments/assets/2794e96c-ab12-471a-b059-eb8de8f48685" />
 
 ### Components
 
@@ -98,6 +99,8 @@ The system uses `SupervisorState` which includes:
 - Checks completion status of research, analysis, and report
 - Uses LLM to make routing decisions
 - Manages overall workflow
+![Uploading image.png…]()
+
 
 #### Researcher Agent
 - Gathers comprehensive information about the topic
