@@ -99,7 +99,9 @@ The system uses `SupervisorState` which includes:
 - Checks completion status of research, analysis, and report
 - Uses LLM to make routing decisions
 - Manages overall workflow
-![Uploading image.png…]()
+
+<img width="540" height="578" alt="image" src="https://github.com/user-attachments/assets/1e217484-7867-4ab3-aad3-1599ff0df542" />
+
 
 
 #### Researcher Agent
