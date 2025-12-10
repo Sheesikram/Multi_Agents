@@ -245,8 +245,7 @@ Feel free to extend this system by:
 
 ## 📄 License
 
-This project is part of the Agentic-Rag-with-LangGraph repository.
-
+This project made by Shees Ikram
 ## 🙏 Acknowledgments
 
 Built using:
